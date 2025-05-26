@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: g++ -std=c++17 -Wall -Wextra -pedantic test.cpp -o check && ./check
+      - run: make test demo
